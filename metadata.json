@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Food2Comic",
+  "description": "An application that automatically generates a cute, child-friendly short comic explaining a food's cultural background from an uploaded photo.",
+  "requestFramePermissions": []
+}
