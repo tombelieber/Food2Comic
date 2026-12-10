@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" fill="none">
+  <title>Food2Comic Multimodal Generation Pipeline</title>
+  <rect width="960" height="230" rx="16" fill="#18181B"/>
+  <rect x="1" y="1" width="958" height="228" rx="15" stroke="#27272A" stroke-width="2"/>
+  <text x="32" y="38" fill="#FAFAFA" font-family="system-ui, sans-serif" font-size="15" font-weight="700">MULTIMODAL PIPELINE · GEMINI 2.5 FLASH + IMAGEN 4.0</text>
+
+  <rect x="32" y="60" width="220" height="138" rx="12" fill="#27272A" stroke="#3F3F46" stroke-width="1.5"/>
+  <text x="48" y="88" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">01 · UPLOAD PHOTO</text>
+  <text x="48" y="114" fill="#FAFAFA" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Any Dish Photo</text>
+  <text x="48" y="138" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="12">• Choose 4–8 panels</text>
+  <text x="48" y="160" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="12">• 繁體中文 (zh-TW) or EN</text>
+  <text x="48" y="182" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="12">• Kid-safe input gate</text>
+
+  <path d="M252 129H292" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M285 122L294 129L285 136" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="300" y="60" width="292" height="138" rx="12" fill="#2A1D24" stroke="#FB7185" stroke-width="1.5"/>
+  <text x="316" y="88" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">02 · SCRIPT &amp; SAFETY (GEMINI 2.5 FLASH)</text>
+  <text x="316" y="114" fill="#FAFAFA" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Structured JSON Storyboard</text>
+  <text x="316" y="138" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12">• Identifies dish + cultural origin</text>
+  <text x="316" y="160" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12">• Strict safety_gate (ages 6–12)</text>
+  <text x="316" y="182" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12">• Consistency tokens + speech bubbles</text>
+
+  <path d="M592 129H632" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M625 122L634 129L625 136" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="640" y="60" width="288" height="138" rx="12" fill="#182924" stroke="#34D399" stroke-width="1.5"/>
+  <text x="656" y="88" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">03 · COMIC STRIP (IMAGEN 4.0)</text>
+  <text x="656" y="114" fill="#FAFAFA" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">1:1 Cute Cartoon Panels</text>
+  <text x="656" y="138" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12">• Consistent food mascot &amp; narrator</text>
+  <text x="656" y="160" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12">• Rendered speech bubbles + captions</text>
+  <text x="656" y="182" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12">• Story title &amp; cultural moral</text>
+</svg>
